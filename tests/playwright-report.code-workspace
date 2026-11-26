@@ -1,0 +1,25 @@
+{
+	"folders": [
+		{
+			"path": "../playwright-report"
+		},
+		{
+			"path": "../test-results"
+		},
+		{
+			"path": "."
+		},
+		{
+			"path": "../src"
+		},
+		{
+			"path": "../.github"
+		},
+		{
+			"path": "../node_modules"
+		},
+		{
+			"path": "../public"
+		}
+	]
+}
